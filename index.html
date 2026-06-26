@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aadhaar Voting System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h2>Aadhaar Voting System</h2>
+
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#admin">Admin</a></li>
+                <li><a href="#candidates">Candidates</a></li>
+                <li><a href="#register">Register</a></li>
+                <li><a href="#vote">Vote</a></li>
+                <li><a href="#results">Results</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+
+        <h1>Secure Digital Voting Platform</h1>
+
+        <p>
+            Aadhaar Based Voting System
+        </p>
+
+        <button>Register</button>
+        <button>Vote Now</button>
+
+    </section>
+
+    <!-- Admin Panel -->
+    <section id="admin" class="container">
+
+        <h2>Admin Panel</h2>
+
+        <input
+            type="text"
+            id="ownerAddress"
+            placeholder="Enter Owner Name">
+
+        <div class="button-group">
+
+            <button onclick="openRegistration()">
+                Open Registration
+            </button>
+
+            <button onclick="closeRegistration()">
+                Close Registration
+            </button>
+
+            <button onclick="openVoting()">
+                Open Voting
+            </button>
+
+            <button onclick="closeVoting()">
+                Close Voting
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Candidate Management -->
+    <section id="candidates" class="container">
+
+        <h2>Candidate Management</h2>
+
+        <input
+            type="text"
+            id="candidateNames"
+            placeholder="Add Candidates (comma separated)">
+
+        <button onclick="addCandidates()">
+            Add Candidate
+        </button>
+
+    </section>
+
+    <!-- Voter Registration -->
+    <section id="register" class="container">
+
+        <h2>Voter Registration</h2>
+
+        <input
+            type="text"
+            id="voterHash"
+            placeholder="Enter Aadhaar Hash">
+
+        <button onclick="registerVoter()">
+            Register Voter
+        </button>
+
+        <br><br>
+
+        <input
+            type="text"
+            id="bulkVoters"
+            placeholder="Bulk Register (comma separated)">
+
+        <button onclick="bulkRegisterVoters()">
+            Bulk Register
+        </button>
+
+    </section>
+
+    <!-- Vote Section -->
+    <section id="vote" class="container">
+
+        <h2>Cast Your Vote</h2>
+
+        <input
+            type="text"
+            id="voterName"
+            placeholder="Enter Voter Name">
+
+        <input
+            type="number"
+            id="voteIndex"
+            min="0"
+            placeholder="Candidate Number">
+
+        <button onclick="castVote()">
+            Submit Vote
+        </button>
+
+    </section>
+
+    <!-- Election Results -->
+    <section id="results" class="container">
+
+        <h2>Election Results</h2>
+
+        <button onclick="showAllCandidates()">
+            Show Candidates
+        </button>
+
+        <button onclick="showWinner()">
+            Show Winner
+        </button>
+
+        <br><br>
+
+        <ul id="candidatesList">
+
+        </ul>
+
+    </section>
+
+    <!-- Winner Section -->
+    <section id="winner" class="container">
+
+        <h2>Winner Declaration</h2>
+
+        <h1>
+            🏆 Winner Will Be Displayed Here
+        </h1>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Aadhaar Voting System 
+            
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+
+</body>
+
+</html>
