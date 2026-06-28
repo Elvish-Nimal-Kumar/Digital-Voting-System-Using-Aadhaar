@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Voting System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <h2>Aadhaar Voting System</h2>
+</header>
+
+<section class="hero">
+    <h1>Secure Digital Voting Platform</h1>
+</section>
+
+<!-- ================= ADMIN ================= -->
+<section class="container">
+
+    <h2>Admin Panel</h2>
+
+    <input id="adminKey" placeholder="Enter Admin Key">
+    <button onclick="verifyAdmin()">Login Admin</button>
+
+    <div class="button-group">
+
+        <button onclick="openRegistration()">Open Registration</button>
+        <button onclick="closeRegistration()">Close Registration</button>
+        <button onclick="openVoting()">Open Voting</button>
+        <button onclick="closeVoting()">Close Voting</button>
+
+    </div>
+
+</section>
+
+<!-- ================= CANDIDATES ================= -->
+<section class="container">
+
+    <h2>Candidate Management</h2>
+
+    <input id="candidateNames" placeholder="Add Candidates (comma separated)">
+    <button onclick="addCandidates()">Add Candidate</button>
+
+</section>
+
+<!-- ================= VOTERS ================= -->
+<section class="container">
+
+    <h2>Voter Registration</h2>
+
+    <input id="voterHash" placeholder="Enter Aadhaar Hash">
+    <button onclick="registerVoter()">Register</button>
+
+    <br><br>
+
+    <input id="bulkVoters" placeholder="Bulk Register(Use Comma)">
+    <button onclick="bulkRegisterVoters()">Bulk Register</button>
+
+</section>
+
+<!-- ================= VOTE ================= -->
+<section class="container">
+
+    <h2>Cast Vote</h2>
+
+    <input id="voterName" placeholder="Aadhaar Hash">
+    <input id="voteIndex" type="number" placeholder="Candidate Index Value">
+
+    <button onclick="castVote()">Submit Vote</button>
+
+</section>
+
+<!-- ================= RESULTS ================= -->
+<section class="container">
+
+    <h2>Election Results</h2>
+
+    <button onclick="showAllCandidates()">Show Candidates</button>
+    <button onclick="showWinner()">Show Winner</button>
+
+    <ul id="candidatesList"></ul>
+
+</section>
+
+<!-- ================= WINNER ================= -->
+<section class="container winner-container">
+
+    <h2>Winner Declaration</h2>
+
+    <h1 id="winnerBox">🏆 Winner Will Be Displayed Here</h1>
+
+</section>
+
+<!-- ================= SUBMIT ================= -->
+<section class="container submit-container">
+<center>
+    <h2>Submit Election</h2>
+
+</center>
+
+    <div class="submit-center">
+        <button onclick="submitElection()">Submit Election</button>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Aadhaar Voting System</p>
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>

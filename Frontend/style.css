@@ -1,0 +1,102 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial;
+    background: #f5f5f5;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* HERO */
+.hero {
+    background: #3282ea;
+    color: white;
+    text-align: center;
+    padding: 60px;
+}
+
+/* CONTAINER */
+.container {
+    width: 85%;
+    margin: 20px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* BUTTONS */
+button {
+    background: #2563eb;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* INPUT */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+/* CENTER BUTTONS */
+.button-group,
+.submit-center {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* WINNER */
+.winner-container {
+    background: #fdf9d9;
+    text-align: center;
+}
+
+#winnerBox {
+    color: #b8860b;
+    font-size: 28px;
+}
+
+/* CANDIDATE CARD */
+#candidatesList {
+    list-style: none;
+}
+
+.candidate-card {
+    display: flex;
+    justify-content: space-between;
+    background: #e2e8f0;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
