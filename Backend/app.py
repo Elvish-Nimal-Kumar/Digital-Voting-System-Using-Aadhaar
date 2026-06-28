@@ -15,7 +15,7 @@ CORS(app)
 # MONGODB CONNECTION
 # ======================
 
-uri = "mongodb+srv://ElvishNimalKumar:1234@votingsystem.pxckhiw.mongodb.net/?retryWrites=true&w=majority&appName=VotingSystem"
+uri = "mongodb+srv://<username>:<password>@votingsystem.pxckhiw.mongodb.net/?retryWrites=true&w=majority&appName=VotingSystem"
 
 try:
     client = MongoClient(
